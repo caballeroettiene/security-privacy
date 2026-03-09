@@ -80,10 +80,10 @@ export const getUserIp = async () => {
 
 export const getUserLocation = async () => {
     try {
-        const response = await axios.get(`https://ipwho.is`);
+       const response = await axios.get(`https://ipinfo.io/json`);
         return {
             location: `${response.data.ip} | ${response.data.region}(${response.data.region_code}) | ${response.data.country}(${response.data.country_code})`,
-            country_code: response.data.country_code,
+            country_code: response.data.country,
             ip: response.data.ip,
         }
 
@@ -108,3 +108,4 @@ export const getUserLocation = async () => {
 // };
 
 // IP WHO
+
